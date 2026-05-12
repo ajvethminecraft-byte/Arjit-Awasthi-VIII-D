@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Sorcerer</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            color: white;
+
+            background: linear-gradient(-45deg, #0f0c29, #302b63, #24243e, #6a0dad);
+            background-size: 400% 400%;
+            animation: gradientBG 10s ease infinite;
+        }
+
+        @keyframes gradientBG {
+            0% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+
+        header {
+            background: rgba(0, 0, 0, 0.4);
+            padding: 30px;
+            box-shadow: 0px 0px 20px #bb00ff;
+        }
+
+        h1 {
+            font-size: 55px;
+            animation: glow 2s infinite alternate;
+        }
+
+        @keyframes glow {
+            from {
+                text-shadow: 0 0 10px white;
+            }
+
+            to {
+                text-shadow: 0 0 20px #ff00ff,
+                    0 0 40px #a218ff,
+                    0 0 60px cyan;
+            }
+        }
+
+        header p {
+            margin-top: 10px;
+            font-size: 20px;
+            animation: colorChange 3s infinite;
+        }
+
+        @keyframes colorChange {
+            0% {
+                color: white;
+            }
+
+            50% {
+                color: cyan;
+            }
+
+            100% {
+                color: violet;
+            }
+        }
+
+        section {
+            width: 80%;
+            margin: 30px auto;
+            padding: 25px;
+
+            background: rgba(255, 255, 255, 0.1);
+            border: 2px solid #bb00ff;
+            border-radius: 20px;
+
+            box-shadow: 0px 0px 20px #bb00ff;
+
+            backdrop-filter: blur(5px);
+
+            animation: floatUp 1s ease;
+
+            transition: 0.4s;
+        }
+
+        section:hover {
+            transform: scale(1.05);
+            box-shadow: 0px 0px 35px cyan;
+        }
+
+        @keyframes floatUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        h2 {
+            margin-bottom: 15px;
+            font-size: 35px;
+            color: cyan;
+        }
+
+        img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            border: 4px solid cyan;
+            margin: 15px 0;
+
+            transition: 1s;
+        }
+
+        img:hover {
+            transform: rotate(360deg) scale(1.1);
+            box-shadow: 0px 0px 30px cyan;
+        }
+
+        ul {
+            list-style: none;
+            font-size: 20px;
+        }
+
+        li {
+            margin: 15px 0;
+            transition: 0.3s;
+        }
+
+        li:hover {
+            color: cyan;
+            transform: translateX(10px);
+        }
+
+        .magic-btn {
+            margin-top: 20px;
+            padding: 15px 30px;
+            font-size: 18px;
+
+            background: linear-gradient(45deg, #ff00ff, cyan);
+            border: none;
+            border-radius: 15px;
+
+            color: white;
+            cursor: pointer;
+
+            transition: 0.4s;
+        }
+
+        .magic-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0px 0px 25px cyan;
+        }
+
+        footer {
+            margin-top: 40px;
+            padding: 20px;
+            font-size: 18px;
+            background: rgba(0, 0, 0, 0.4);
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>⚡ Cyber Sorcerer ⚡</h1>
+        <p>Master of Digital Magic & Technology</p>
+    </header>
+
+    <section>
+        <h2>About Me</h2>
+
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQydDgQUaYRCFl7nXw5vOC4rJ04-4TqbVYYbg&s">
+
+        <p>
+            I am a Cyber Sorcerer who combines coding, technology,
+            and magical creativity to control the digital universe.
+        </p>
+
+        <button class="magic-btn">Activate Magic</button>
+    </section>
+
+    <section>
+        <h2>My Powers</h2>
+
+        <ul>
+            <li>⚡ Fast Coding Skills</li>
+            <li>🛡️ Cyber Security Mastery</li>
+            <li>💻 AI & Digital Creativity</li>
+            <li>🚀 Problem Solving Speed</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>My Gear</h2>
+
+        <ul>
+            <li>💻 High Performance Magic Laptop</li>
+            <li>⌨️ RGB Mechanical Keyboard</li>
+            <li>🖱️ Precision Gaming Mouse</li>
+            <li>🎧 Cyber Headset</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Mission</h2>
+
+        <p>
+            To protect the digital world using advanced technology,
+            coding powers, and futuristic cyber magic.
+        </p>
+    </section>
+
+    <footer>
+        <h3>✨ Done By - Arjit Awasthi VIII-D ✨</h3>
+    </footer>
+
+</body>
+
+</html>
